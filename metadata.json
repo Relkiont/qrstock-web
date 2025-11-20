@@ -1,0 +1,5 @@
+{
+  "name": "QrStock Web",
+  "description": "A React-based implementation of the QrStock university project. Features a local inventory database, QR code generation for medicines, and a file-based QR scanner that generates PDF reports.",
+  "requestFramePermissions": []
+}
